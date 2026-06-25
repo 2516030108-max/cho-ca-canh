@@ -1,0 +1,634 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 14 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:10.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";}
+.MsoChpDefault
+	{font-family:"Calibri","sans-serif";}
+.MsoPapDefault
+	{margin-bottom:10.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;vi&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;title&gt;Template Web Hoàn Ch&#7881;nh&lt;/title&gt;</p>
+
+<p class=MsoNormal>    &lt;style&gt;</p>
+
+<p class=MsoNormal>        /*
+==========================================================================</p>
+
+<p class=MsoNormal>           1. RESET &amp; SETUP CHUNG</p>
+
+<p class=MsoNormal>          
+========================================================================== */</p>
+
+<p class=MsoNormal>        * {</p>
+
+<p class=MsoNormal>            margin: 0;</p>
+
+<p class=MsoNormal>            padding: 0;</p>
+
+<p class=MsoNormal>            box-sizing: border-box;</p>
+
+<p class=MsoNormal>            font-family: 'Segoe UI', Tahoma, Geneva,
+Verdana, sans-serif;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        body {</p>
+
+<p class=MsoNormal>            background-color: #f4f7f6;</p>
+
+<p class=MsoNormal>            color: #333;</p>
+
+<p class=MsoNormal>            line-height: 1.6;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        a {</p>
+
+<p class=MsoNormal>            text-decoration: none;</p>
+
+<p class=MsoNormal>            color: inherit;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /*
+==========================================================================</p>
+
+<p class=MsoNormal>           2. HEADER &amp; NAVIGATION</p>
+
+<p class=MsoNormal>          
+========================================================================== */</p>
+
+<p class=MsoNormal>        header {</p>
+
+<p class=MsoNormal>            background-color: #2c3e50;</p>
+
+<p class=MsoNormal>            color: #fff;</p>
+
+<p class=MsoNormal>            padding: 1rem 2rem;</p>
+
+<p class=MsoNormal>            position: sticky;</p>
+
+<p class=MsoNormal>            top: 0;</p>
+
+<p class=MsoNormal>            z-index: 1000;</p>
+
+<p class=MsoNormal>            box-shadow: 0 2px 5px rgba(0,0,0,0.1);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .navbar {</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: space-between;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            max-width: 1200px;</p>
+
+<p class=MsoNormal>            margin: 0 auto;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .logo {</p>
+
+<p class=MsoNormal>            font-size: 1.5rem;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            color: #3498db;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .nav-links {</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            list-style: none;</p>
+
+<p class=MsoNormal>            gap: 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .nav-links a {</p>
+
+<p class=MsoNormal>            transition: color 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .nav-links a:hover {</p>
+
+<p class=MsoNormal>            color: #3498db;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /*
+==========================================================================</p>
+
+<p class=MsoNormal>           3. HERO SECTION (BANNER CHÍNH)</p>
+
+<p class=MsoNormal>          
+========================================================================== */</p>
+
+<p class=MsoNormal>        .hero {</p>
+
+<p class=MsoNormal>            background: linear-gradient(135deg, #1e3c72 0%,
+#2a5298 100%);</p>
+
+<p class=MsoNormal>            color: #fff;</p>
+
+<p class=MsoNormal>            height: 60vh;</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            flex-direction: column;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            padding: 0 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .hero h1 {</p>
+
+<p class=MsoNormal>            font-size: 3rem;</p>
+
+<p class=MsoNormal>            margin-bottom: 1rem;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .hero p {</p>
+
+<p class=MsoNormal>            font-size: 1.2rem;</p>
+
+<p class=MsoNormal>            margin-bottom: 2rem;</p>
+
+<p class=MsoNormal>            max-width: 600px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .btn {</p>
+
+<p class=MsoNormal>            display: inline-block;</p>
+
+<p class=MsoNormal>            background-color: #e74c3c;</p>
+
+<p class=MsoNormal>            color: #fff;</p>
+
+<p class=MsoNormal>            padding: 0.8rem 2rem;</p>
+
+<p class=MsoNormal>            border-radius: 5px;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            transition: background 0.3s ease, transform 0.2s
+ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .btn:hover {</p>
+
+<p class=MsoNormal>            background-color: #c0392b;</p>
+
+<p class=MsoNormal>            transform: translateY(-3px);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /*
+==========================================================================</p>
+
+<p class=MsoNormal>           4. MAIN CONTENT &amp; CARDS SECTION</p>
+
+<p class=MsoNormal>          
+========================================================================== */</p>
+
+<p class=MsoNormal>        .container {</p>
+
+<p class=MsoNormal>            max-width: 1200px;</p>
+
+<p class=MsoNormal>            margin: 3rem auto;</p>
+
+<p class=MsoNormal>            padding: 0 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .section-title {</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            margin-bottom: 2rem;</p>
+
+<p class=MsoNormal>            font-size: 2rem;</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .section-title::after {</p>
+
+<p class=MsoNormal>            content: '';</p>
+
+<p class=MsoNormal>            display: block;</p>
+
+<p class=MsoNormal>            width: 50px;</p>
+
+<p class=MsoNormal>            height: 4px;</p>
+
+<p class=MsoNormal>            background-color: #3498db;</p>
+
+<p class=MsoNormal>            margin: 10px auto 0;</p>
+
+<p class=MsoNormal>            border-radius: 2px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .grid-layout {</p>
+
+<p class=MsoNormal>            display: grid;</p>
+
+<p class=MsoNormal>            grid-template-columns: repeat(auto-fit,
+minmax(300px, 1fr));</p>
+
+<p class=MsoNormal>            gap: 30px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .card {</p>
+
+<p class=MsoNormal>            background-color: #fff;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            overflow: hidden;</p>
+
+<p class=MsoNormal>            box-shadow: 0 4px 6px rgba(0,0,0,0.05);</p>
+
+<p class=MsoNormal>            transition: transform 0.3s ease, box-shadow 0.3s
+ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .card:hover {</p>
+
+<p class=MsoNormal>            transform: translateY(-5px);</p>
+
+<p class=MsoNormal>            box-shadow: 0 10px 20px rgba(0,0,0,0.1);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .card-img {</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 200px;</p>
+
+<p class=MsoNormal>            background-color: #ddd;</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            color: #666;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .card-body {</p>
+
+<p class=MsoNormal>            padding: 20px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .card-body h3 {</p>
+
+<p class=MsoNormal>            margin-bottom: 10px;</p>
+
+<p class=MsoNormal>            color: #2c3e50;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .card-body p {</p>
+
+<p class=MsoNormal>            color: #666;</p>
+
+<p class=MsoNormal>            font-size: 0.95rem;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /*
+==========================================================================</p>
+
+<p class=MsoNormal>           5. FOOTER</p>
+
+<p class=MsoNormal>          
+========================================================================== */</p>
+
+<p class=MsoNormal>        footer {</p>
+
+<p class=MsoNormal>            background-color: #2c3e50;</p>
+
+<p class=MsoNormal>            color: #bdc3c7;</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            padding: 2rem;</p>
+
+<p class=MsoNormal>            margin-top: 4rem;</p>
+
+<p class=MsoNormal>            font-size: 0.9rem;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /*
+==========================================================================</p>
+
+<p class=MsoNormal>           6. RESPONSIVE (MÀN HÌNH NH&#7886;)</p>
+
+<p class=MsoNormal>          
+========================================================================== */</p>
+
+<p class=MsoNormal>        @media (max-width: 768px) {</p>
+
+<p class=MsoNormal>            .navbar {</p>
+
+<p class=MsoNormal>                flex-direction: column;</p>
+
+<p class=MsoNormal>                gap: 15px;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            .hero h1 {</p>
+
+<p class=MsoNormal>                font-size: 2rem;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            .hero p {</p>
+
+<p class=MsoNormal>                font-size: 1rem;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;header&gt;</p>
+
+<p class=MsoNormal>        &lt;nav class=&quot;navbar&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div
+class=&quot;logo&quot;&gt;MyBrand&lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;ul class=&quot;nav-links&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Trang
+Ch&#7911;&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;D&#7883;ch
+V&#7909;&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;S&#7843;n
+Ph&#7849;m&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Liên H&#7879;&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>            &lt;/ul&gt;</p>
+
+<p class=MsoNormal>        &lt;/nav&gt;</p>
+
+<p class=MsoNormal>    &lt;/header&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;section class=&quot;hero&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h1&gt;Chào M&#7915;ng &#272;&#7871;n V&#7899;i Website
+C&#7911;a Tôi&lt;/h1&gt;</p>
+
+<p class=MsoNormal>        &lt;p&gt;&#272;ây là m&#7897;t template hoàn ch&#7881;nh,
+s&#7841;ch s&#7869; và s&#7861;n sàng &#273;&#7875; b&#7841;n tùy bi&#7871;n
+theo ý mu&#7889;n cá nhân.&lt;/p&gt;</p>
+
+<p class=MsoNormal>        &lt;a href=&quot;#&quot;
+class=&quot;btn&quot;&gt;Khám Phá Ngay&lt;/a&gt;</p>
+
+<p class=MsoNormal>    &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;main class=&quot;container&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h2 class=&quot;section-title&quot;&gt;D&#7883;ch
+V&#7909; N&#7893;i B&#7853;t&lt;/h2&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;div class=&quot;grid-layout&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;card-img&quot;
+style=&quot;background: #3498db; color: white;&quot;&gt;Hình &#7843;nh
+1&lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;card-body&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;Thi&#7871;t K&#7871;
+Web&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;p&gt;Giao di&#7879;n hi&#7879;n
+&#273;&#7841;i, t&#7889;i &#432;u hóa tr&#7843;i nghi&#7879;m ng&#432;&#7901;i
+dùng trên m&#7885;i thi&#7871;t b&#7883; di &#273;&#7897;ng và máy
+tính.&lt;/p&gt;</p>
+
+<p class=MsoNormal>                    &lt;a href=&quot;#&quot;
+style=&quot;color: #3498db; font-weight: bold;&quot;&gt;Xem thêm
+&amp;rarr;&lt;/a&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;card-img&quot;
+style=&quot;background: #2ecc71; color: white;&quot;&gt;Hình &#7843;nh
+2&lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;card-body&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;Marketing Online&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;p&gt;Giúp doanh nghi&#7879;p c&#7911;a
+b&#7841;n ti&#7871;p c&#7853;n hàng tri&#7879;u khách hàng ti&#7873;m n&#259;ng
+thông qua các kênh s&#7889;.&lt;/p&gt;</p>
+
+<p class=MsoNormal>                    &lt;a href=&quot;#&quot;
+style=&quot;color: #2ecc71; font-weight: bold;&quot;&gt;Xem thêm
+&amp;rarr;&lt;/a&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;card-img&quot;
+style=&quot;background: #9b59b6; color: white;&quot;&gt;Hình &#7843;nh
+3&lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;card-body&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3&gt;H&#7895; Tr&#7907;
+24/7&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;p&gt;&#272;&#7897;i ng&#361; k&#7929;
+thu&#7853;t luôn s&#7861;n sàng h&#7895; tr&#7907; và gi&#7843;i &#273;áp m&#7885;i
+th&#7855;c m&#7855;c c&#7911;a b&#7841;n b&#7845;t c&#7913; lúc nào.&lt;/p&gt;</p>
+
+<p class=MsoNormal>                    &lt;a href=&quot;#&quot;
+style=&quot;color: #9b59b6; font-weight: bold;&quot;&gt;Xem thêm
+&amp;rarr;&lt;/a&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/main&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;footer&gt;</p>
+
+<p class=MsoNormal>        &lt;p&gt;&amp;copy; 2026 B&#7843;n quy&#7873;n thu&#7897;c
+v&#7873; MyBrand. Thi&#7871;t k&#7871; b&#7903;i Gemini.&lt;/p&gt;</p>
+
+<p class=MsoNormal>    &lt;/footer&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
